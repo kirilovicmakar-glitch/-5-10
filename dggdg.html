@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Село Глухів</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(to bottom, #e8f5e9, #f1f8e9);
+        color: #333;
+    }
+
+    header {
+        height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center/cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 64px;
+        letter-spacing: 2px;
+    }
+
+    header p {
+        font-size: 24px;
+        margin-top: 10px;
+    }
+
+    nav {
+        background: #1b5e20;
+        padding: 15px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #c8e6c9;
+    }
+
+    section {
+        padding: 70px 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #2e7d32;
+        font-size: 32px;
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        margin-bottom: 25px;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        text-align: center;
+    }
+
+    .stat {
+        background: #2e7d32;
+        color: white;
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+    .mayor-text {
+        line-height: 1.6;
+        font-size: 18px;
+    }
+
+    .news-item {
+        margin-bottom: 20px;
+    }
+
+    .news-item h4 {
+        color: #1b5e20;
+        margin-bottom: 5px;
+    }
+
+    footer {
+        background: #1b5e20;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Село Глухів</h1>
+    <p>Місце, де природа і спокій живуть разом 🌿</p>
+</header>
+
+<nav>
+    <a href="#about">Про село</a>
+    <a href="#history">Історія</a>
+    <a href="#places">Місця</a>
+    <a href="#life">Життя</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#mayor">Мер</a>
+    <a href="#news">Новини</a>
+</nav>
+
+<section id="about">
+    <h2>Про село</h2>
+    <div class="card">
+        <p>
+            Глухів — затишне вигадане село, розташоване серед густих лісів,
+            широких полів і чистих річок. Тут мешкає близько 1200 жителів.
+        </p>
+        <p>
+            Село славиться своєю природою, традиціями та гостинністю.
+            Це ідеальне місце для тих, хто шукає спокій і гармонію.
+        </p>
+    </div>
+
+    <div class="stats">
+        <div class="stat">👨‍👩‍👧‍👦 1200 жителів</div>
+        <div class="stat">🌳 3 ліси поруч</div>
+        <div class="stat">🏫 1 школа</div>
+        <div class="stat">🏞 2 озера</div>
+    </div>
+</section>
+
+<section id="history">
+    <h2>Історія</h2>
+    <div class="card">
+        <p>
+            Засноване понад 300 років тому, село Глухів стало домівкою для
+            мандрівників, які шукали нове життя.
+        </p>
+        <p>
+            За легендою, назва села походить від тиші, яка панує тут —
+            настільки глибокої, що можна почути навіть шелест листя.
+        </p>
+    </div>
+</section>
+
+<section id="places">
+    <h2>Цікаві місця</h2>
+    <div class="card">
+        <ul>
+            <li>🌳 Старий дуб (500 років)</li>
+            <li>🏞 Озеро Тихе з кришталевою водою</li>
+            <li>⛪ Дерев’яна церква XVIII століття</li>
+            <li>🌄 Пагорб світанків (найкращий вид)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="life">
+    <h2>Життя в селі</h2>
+    <div class="card">
+        <p>
+            Жителі Глухова займаються фермерством, риболовлею та ремеслами.
+            Тут регулярно проходять ярмарки, свята та фестивалі.
+        </p>
+        <p>
+            Найвідоміша подія — "Свято врожаю", де можна скуштувати
+            традиційні страви та послухати музику.
+        </p>
+        <p>
+            Діти грають на місцевому майданчику, а дорослі люблять вечірні
+            прогулянки вздовж річки. Атмосфера тут спокійна та дружня.
+        </p>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Галерея</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+    </div>
+</section>
+
+<section id="mayor">
+    <h2>Улюблений мер</h2>
+    <div class="card mayor-text">
+        <p>
+            Іван Петренко — мер села з 2015 року. Народився і виріс у Глухові.
+            Він модернізував інфраструктуру, створив нові робочі місця
+            та зробив село популярним туристичним напрямком.
+        </p>
+        <p>
+            Його головна мета — зробити Глухів найкращим селом в Україні.
+            Мешканці поважають його за чесність, доброту та турботу про людей.
+        </p>
+    </div>
+</section>
+
+<section id="news">
+    <h2>Новини</h2>
+    <div class="card">
+        <div class="news-item">
+            <h4>📅 12 березня 2026</h4>
+            <p>Відкрито нову велосипедну доріжку через сільські поля та ліс.</p>
+        </div>
+        <div class="news-item">
+            <h4>📅 28 лютого 2026</h4>
+            <p>Свято врожаю зібрало більше 500 відвідувачів та ремісників.</p>
+        </div>
+        <div class="news-item">
+            <h4>📅 15 січня 2026</h4>
+            <p>Місцева школа отримала нове обладнання для класів природознавства.</p>
+        </div>
+        <div class="news-item">
+            <h4>📅 01 січня 2026</h4>
+            <p>Село святкує Новий рік традиційним фестивалем із феєрверками.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Село Глухів | Вигаданий проєкт</p>
+</footer>
+
+</body>
+</html>
